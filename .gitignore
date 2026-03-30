@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Data files (regeneratable)
+data/raw_data.csv
+data/cleaned_data.csv
+output/charts/*.png
+output/report.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+*.pyc
